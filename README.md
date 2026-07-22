@@ -1,11 +1,11 @@
-Chocolate Sales Analysis Dashboard
+# Chocolate Sales Analysis Dashboard
 
 # Project Overview
-This project analyzes chocolate sales data using Microsoft Excel. The main objective is to identify sales trends, profit performance, top-selling products, and regional performance through an interactive dashboard.
+This project analyzes chocolate sales data using Microsoft Excel. The dashboard provides valuable business insights by analyzing sales performance, profit, product performance, and regional sales trends through interactive visualizations.
 
 # Objectives
 Analyze overall sales performance
-Identify top-performing products
+Identify top-selling chocolate products
 Compare sales across different regions
 Analyze profit and profit margin
 Create an interactive dashboard for business insights
@@ -14,37 +14,39 @@ Create an interactive dashboard for business insights
 Microsoft Excel
 Pivot Tables
 Pivot Charts
+Slicers
 Data Cleaning
-Excel Dashboard
+Dashboard Design
 
-# Key Features
-Total Sales Analysis
-Total Profit Analysis
+# Dashboard Features
+Total Sales
+Total Profit
 Profit Margin Analysis
-Region-wise Sales
-Product-wise Performance
-Interactive Dashboard with Charts
+Region-wise Sales Analysis
+Product-wise Sales Analysis
+Monthly Sales Trend
+Interactive Dashboard with Slicers
 
 # Files Included
-Chocolate_Sales_Dataset.xlsx
 Chocolate_Sales_Dashboard.xlsx
+Chocolate_Sales_Dataset.xlsx
 Project_Report.pdf
 Dashboard_Screenshot.png
 
-# Dashboard Insights
-Identified the best-performing products.
-Compared sales across different regions.
-Analyzed profit trends and profit margins.
-Created a dashboard for easy business decision-making.
+# Key Insights
+Identified the best-selling chocolate products.
+Compared sales performance across different regions.
+Analyzed profit and profit margin trends.
+Built an interactive Excel dashboard to support business decision-making.
 
 # Skills Demonstrated
 Data Cleaning
 Data Analysis
 Data Visualization
+Dashboard Development
 Business Intelligence
-Dashboard Design
-Analytical Thinking
+Microsoft Excel
 
 # Author
-SMILIYA S
+SMILIYA S  
 Data Analyst Aspirant
